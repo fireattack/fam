@@ -1,0 +1,20 @@
+[project]
+readme = "README.md"
+name = "fam-recorder"
+version = "0.1.0"
+description = "Record authorized FAM WebRTC broadcasts with Chrome"
+requires-python = ">=3.11"
+dependencies = ["av>=16,<20", "playwright>=1.54,<2"]
+
+[project.scripts]
+fam = "fam:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["fam"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.12"]
