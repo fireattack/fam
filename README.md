@@ -1,6 +1,8 @@
 # fam
 
-Record FAM live broadcasts to MKV without re-encoding. Requires Google Chrome and [uv](https://docs.astral.sh/uv/).
+Record FAM live broadcasts to MKV without re-encoding.
+
+Install [Google Chrome](https://www.google.com/chrome/) and [uv](https://docs.astral.sh/uv/) first. uv installs the Python dependencies automatically, but it won’t install Chrome.
 
 ```sh
 git clone https://github.com/fireattack/fam.git
